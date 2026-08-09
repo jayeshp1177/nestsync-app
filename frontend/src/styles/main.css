@@ -1,0 +1,56 @@
+/* src/styles/main.css */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+/* Add this to the VERY TOP of your main CSS file */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body, button, input, select, textarea {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #1e293b; /* A softer, professional dark gray instead of harsh black */
+}
+
+h1, h2, h3, h4 {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.app-container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+}
+
+.main-content {
+    flex: 1;
+    overflow-y: auto;
+    background-color: #fcfcfc; /* Or your preferred background */
+    padding: 24px;
+}
+
+.expense-card {
+  background: white;
+  padding: 32px;
+  border-radius: 20px; /* Softer, rounder corners */
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  /* The AAA-Grade Drop Shadow: Multiple layers for realistic depth */
+  box-shadow: 
+    0 4px 6px -1px rgba(0, 0, 0, 0.05),
+    0 10px 15px -3px rgba(0, 0, 0, 0.02),
+    0 20px 25px -5px rgba(0, 0, 0, 0.01);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Make it float up slightly when they hover near it */
+.expense-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 
+    0 10px 15px -3px rgba(0, 0, 0, 0.08),
+    0 20px 25px -5px rgba(0, 0, 0, 0.04),
+    0 25px 50px -12px rgba(0, 0, 0, 0.02);
+}
+
+/* This is the key: All pages should use this class to mirror the dashboard layout */
+.page-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* Two-column layout like your PDF */
+    gap: 24px;
+}

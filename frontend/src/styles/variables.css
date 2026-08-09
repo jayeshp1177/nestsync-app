@@ -1,0 +1,33 @@
+:root {
+  /* Brand Colors */
+  --color-primary: #003366; /* Deep Navy from the NestSync logo */
+  --color-primary-light: #e6f0fa;
+  --color-background: #FDFBF7; /* Soft beige background */
+  --color-surface: #FFFFFF; /* White for cards and sidebar */
+  
+  /* Utility Colors */
+  --color-success: #4CAF50; /* Green for settled/resolved */
+  --color-success-light: #e8f5e9;
+  --color-danger: #F44336; /* Red for owed/open issues */
+  --color-danger-light: #ffebee;
+  --color-warning: #FFC107;
+  
+  /* Text Colors */
+  --color-text-main: #333333;
+  --color-text-muted: #757575;
+  
+  /* Typography */
+  --font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-family-brand: 'Playfair Display', serif; /* For the NestSync logo feel */
+  
+  /* Spacing & Layout */
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  
+  /* Borders & Shadows */
+  --border-radius-md: 12px;
+  --border-radius-lg: 20px;
+  --box-shadow-subtle: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
